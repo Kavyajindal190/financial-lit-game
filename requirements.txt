@@ -1,0 +1,5 @@
+streamlit>=1.36.0
+pydantic>=2.5.0
+python-dotenv>=1.0.1
+# Optional: Only needed if you switch to the OpenAI adapter in Settings
+openai>=1.30.0
