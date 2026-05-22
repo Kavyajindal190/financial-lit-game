@@ -5,7 +5,7 @@ and scores you on **Wealth**, **Risk** (lower is safer → positive delta = risk
 
 ## Features
 - 💻 Streamlit front-end with progress bars, confetti, and toasts
-- 🧠 Deterministic offline scenario generator (no API keys required)
+- 🧠 Deterministic offline scenario generator
 - 🤖 Optional OpenAI adapter hook (if you want LLM-generated scenarios)
 - ✅ Strict schema validation using Pydantic
 - 🔁 Session history and turn-based loop
